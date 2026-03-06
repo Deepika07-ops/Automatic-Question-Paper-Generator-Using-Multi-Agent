@@ -1,0 +1,24 @@
+{
+  "total": 10,
+  "by_subject": {
+    "Physics": 1,
+    "General": 5,
+    "Biology": 1,
+    "Computer Science": 2,
+    "Economics": 1
+  },
+  "by_difficulty": {
+    "Easy": 2,
+    "Medium": 7,
+    "Very Easy": 1
+  },
+  "by_blooms": {
+    "Remember": 2,
+    "Apply": 4,
+    "Understand": 1,
+    "Analyze": 1,
+    "Create": 1,
+    "Evaluate": 1
+  },
+  "duplicates": 0
+}

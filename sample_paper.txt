@@ -1,0 +1,10 @@
+1. What is Newton's Second Law of Motion?
+2. Solve the quadratic equation: x^2 - 5x + 6 = 0
+3. Explain the process of photosynthesis in plants.
+4. Write a Python function to reverse a string.
+5. Compare and contrast TCP and UDP protocols.
+6. Define the term opportunity cost in economics.
+7. Analyze the causes that led to World War I.
+8. Calculate compound interest on Rs.10000 at 10% for 2 years.
+9. Design a database schema for an online shopping system.
+10. Evaluate the impact of social media on mental health.
